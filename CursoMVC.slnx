@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="CapaDatos/CapaDatos.csproj" Id="13a663ea-f375-426a-80cf-bcbe868e02dd" />
+  <Project Path="CapaEntidad/CapaEntidad.csproj" Id="45ac025a-4aec-42f5-b7e3-f764f55cf4e6" />
+  <Project Path="CapaNegocio/CapaNegocio.csproj" Id="24b38d87-9598-4114-b87f-46c892c1014f" />
+  <Project Path="CapaPresentacionAdmin/CapaPresentacionAdmin.csproj" Id="f336d6ca-c31b-4ef5-a3d5-486b0d9c0161" />
+  <Project Path="CapaPresentacionTienda/CapaPresentacionTienda.csproj" Id="36aca0dc-9f27-42f3-bfe4-786d74557365" />
+</Solution>

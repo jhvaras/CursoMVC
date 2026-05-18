@@ -1,0 +1,11 @@
+E:\Programas\Curso de Sistema Web Carrito\CursoMVC\CapaNegocio\bin\Debug\CapaNegocio.dll
+E:\Programas\Curso de Sistema Web Carrito\CursoMVC\CapaNegocio\bin\Debug\CapaNegocio.pdb
+E:\Programas\Curso de Sistema Web Carrito\CursoMVC\CapaNegocio\bin\Debug\CapaDatos.dll
+E:\Programas\Curso de Sistema Web Carrito\CursoMVC\CapaNegocio\bin\Debug\CapaEntidad.dll
+E:\Programas\Curso de Sistema Web Carrito\CursoMVC\CapaNegocio\bin\Debug\CapaDatos.pdb
+E:\Programas\Curso de Sistema Web Carrito\CursoMVC\CapaNegocio\bin\Debug\CapaEntidad.pdb
+E:\Programas\Curso de Sistema Web Carrito\CursoMVC\CapaNegocio\obj\Debug\CapaNegocio.csproj.AssemblyReference.cache
+E:\Programas\Curso de Sistema Web Carrito\CursoMVC\CapaNegocio\obj\Debug\CapaNegocio.csproj.CoreCompileInputs.cache
+E:\Programas\Curso de Sistema Web Carrito\CursoMVC\CapaNegocio\obj\Debug\CapaNego.81B9D119.Up2Date
+E:\Programas\Curso de Sistema Web Carrito\CursoMVC\CapaNegocio\obj\Debug\CapaNegocio.dll
+E:\Programas\Curso de Sistema Web Carrito\CursoMVC\CapaNegocio\obj\Debug\CapaNegocio.pdb
