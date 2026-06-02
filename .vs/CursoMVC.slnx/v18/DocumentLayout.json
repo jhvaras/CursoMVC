@@ -23,7 +23,7 @@
       "RelativeMoniker": "D:0:0:{24B38D87-9598-4114-B87F-46C892C1014F}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\cn_recursos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{24B38D87-9598-4114-B87F-46C892C1014F}|CapaNegocio\\CapaNegocio.csproj|e:\\programas\\curso de sistema web carrito\\cursomvc\\capanegocio\\cn_usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{24B38D87-9598-4114-B87F-46C892C1014F}|CapaNegocio\\CapaNegocio.csproj|E:\\Programas\\Curso de Sistema Web Carrito\\CursoMVC\\capanegocio\\cn_usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{24B38D87-9598-4114-B87F-46C892C1014F}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\cn_usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -50,8 +50,7 @@
               "RelativeToolTip": "CapaNegocio\\CN_Usuarios.cs",
               "ViewState": "AgIAACsAAAAAAAAAAAAgwE4AAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-18T04:21:59.599Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-18T04:21:59.599Z"
             },
             {
               "$type": "Document",
@@ -63,8 +62,7 @@
               "RelativeToolTip": "CapaNegocio\\CN_Recursos.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-17T04:59:33.756Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-17T04:59:33.756Z"
             },
             {
               "$type": "Document",
@@ -76,8 +74,7 @@
               "RelativeToolTip": "CapaEntidad\\Usuario.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-17T01:57:12.911Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-17T01:57:12.911Z"
             },
             {
               "$type": "Document",
@@ -89,8 +86,7 @@
               "RelativeToolTip": "CapaDatos\\CD_Usuarios.cs",
               "ViewState": "AgIAAGMAAAAAAAAAAAAvwHIAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-17T01:02:15.868Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-17T01:02:15.868Z"
             },
             {
               "$type": "Document",
@@ -102,8 +98,7 @@
               "RelativeToolTip": "CapaPresentacionAdmin\\Views\\Home\\Usuarios.cshtml",
               "ViewState": "AgIAAJYAAAAAAAAAAADwv64AAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-17T00:09:47.648Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-17T00:09:47.648Z"
             },
             {
               "$type": "Document",
@@ -113,7 +108,7 @@
               "RelativeDocumentMoniker": "CapaPresentacionAdmin\\Controllers\\HomeController.cs",
               "ToolTip": "E:\\Programas\\Curso de Sistema Web Carrito\\CursoMVC\\CapaPresentacionAdmin\\Controllers\\HomeController.cs",
               "RelativeToolTip": "CapaPresentacionAdmin\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAowCkAAAALAAAAAAAAAA==",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowB4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-15T07:20:46.056Z",
               "EditorCaption": ""
@@ -128,8 +123,7 @@
               "RelativeToolTip": "CapaPresentacionAdmin\\Views\\Shared\\_Layout.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-15T07:00:27.27Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-15T07:00:27.27Z"
             }
           ]
         }

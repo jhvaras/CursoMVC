@@ -39,7 +39,7 @@ namespace CapaPresentacionAdmin.Controllers
             }
             else
             {
-                resultado = new CN_Usuarios().Editar(objeto, out mensaje);
+                 resultado = new CN_Usuarios().Editar(objeto, out mensaje);
             }
             return Json(new { resultado = resultado , mensaje = mensaje }, JsonRequestBehavior.AllowGet);
         }

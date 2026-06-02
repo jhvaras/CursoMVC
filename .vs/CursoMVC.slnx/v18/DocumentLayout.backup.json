@@ -7,24 +7,28 @@
       "RelativeMoniker": "D:0:0:{F336D6CA-C31B-4EF5-A3D5-486B0D9C0161}|CapaPresentacionAdmin\\CapaPresentacionAdmin.csproj|solutionrelative:capapresentacionadmin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{13A663EA-F375-426A-80CF-BCBE868E02DD}|CapaDatos\\CapaDatos.csproj|E:\\Programas\\Curso de Sistema Web Carrito\\CursoMVC\\capadatos\\cd_usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{13A663EA-F375-426A-80CF-BCBE868E02DD}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\cd_usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{45AC025A-4AEC-42F5-B7E3-F764F55CF4E6}|CapaEntidad\\CapaEntidad.csproj|E:\\Programas\\Curso de Sistema Web Carrito\\CursoMVC\\capaentidad\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45AC025A-4AEC-42F5-B7E3-F764F55CF4E6}|CapaEntidad\\CapaEntidad.csproj|solutionrelative:capaentidad\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F336D6CA-C31B-4EF5-A3D5-486B0D9C0161}|CapaPresentacionAdmin\\CapaPresentacionAdmin.csproj|E:\\Programas\\Curso de Sistema Web Carrito\\CursoMVC\\capapresentacionadmin\\views\\home\\usuarios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{F336D6CA-C31B-4EF5-A3D5-486B0D9C0161}|CapaPresentacionAdmin\\CapaPresentacionAdmin.csproj|solutionrelative:capapresentacionadmin\\views\\home\\usuarios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{45AC025A-4AEC-42F5-B7E3-F764F55CF4E6}|CapaEntidad\\CapaEntidad.csproj|E:\\Programas\\Curso de Sistema Web Carrito\\CursoMVC\\capaentidad\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{45AC025A-4AEC-42F5-B7E3-F764F55CF4E6}|CapaEntidad\\CapaEntidad.csproj|solutionrelative:capaentidad\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F336D6CA-C31B-4EF5-A3D5-486B0D9C0161}|CapaPresentacionAdmin\\CapaPresentacionAdmin.csproj|E:\\Programas\\Curso de Sistema Web Carrito\\CursoMVC\\capapresentacionadmin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{F336D6CA-C31B-4EF5-A3D5-486B0D9C0161}|CapaPresentacionAdmin\\CapaPresentacionAdmin.csproj|solutionrelative:capapresentacionadmin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{13A663EA-F375-426A-80CF-BCBE868E02DD}|CapaDatos\\CapaDatos.csproj|E:\\Programas\\Curso de Sistema Web Carrito\\CursoMVC\\capadatos\\cd_usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13A663EA-F375-426A-80CF-BCBE868E02DD}|CapaDatos\\CapaDatos.csproj|solutionrelative:capadatos\\cd_usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{24B38D87-9598-4114-B87F-46C892C1014F}|CapaNegocio\\CapaNegocio.csproj|E:\\Programas\\Curso de Sistema Web Carrito\\CursoMVC\\capanegocio\\cn_recursos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{24B38D87-9598-4114-B87F-46C892C1014F}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\cn_recursos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24B38D87-9598-4114-B87F-46C892C1014F}|CapaNegocio\\CapaNegocio.csproj|e:\\programas\\curso de sistema web carrito\\cursomvc\\capanegocio\\cn_usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24B38D87-9598-4114-B87F-46C892C1014F}|CapaNegocio\\CapaNegocio.csproj|solutionrelative:capanegocio\\cn_usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F336D6CA-C31B-4EF5-A3D5-486B0D9C0161}|CapaPresentacionAdmin\\CapaPresentacionAdmin.csproj|E:\\Programas\\Curso de Sistema Web Carrito\\CursoMVC\\capapresentacionadmin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F336D6CA-C31B-4EF5-A3D5-486B0D9C0161}|CapaPresentacionAdmin\\CapaPresentacionAdmin.csproj|solutionrelative:capapresentacionadmin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,11 +38,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 309,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 5,
+              "Title": "CN_Usuarios.cs",
+              "DocumentMoniker": "E:\\Programas\\Curso de Sistema Web Carrito\\CursoMVC\\CapaNegocio\\CN_Usuarios.cs",
+              "RelativeDocumentMoniker": "CapaNegocio\\CN_Usuarios.cs",
+              "ToolTip": "E:\\Programas\\Curso de Sistema Web Carrito\\CursoMVC\\CapaNegocio\\CN_Usuarios.cs",
+              "RelativeToolTip": "CapaNegocio\\CN_Usuarios.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAgwE4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T04:21:59.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "CN_Recursos.cs",
               "DocumentMoniker": "E:\\Programas\\Curso de Sistema Web Carrito\\CursoMVC\\CapaNegocio\\CN_Recursos.cs",
               "RelativeDocumentMoniker": "CapaNegocio\\CN_Recursos.cs",
@@ -46,30 +63,31 @@
               "RelativeToolTip": "CapaNegocio\\CN_Recursos.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-17T04:59:33.756Z"
+              "WhenOpened": "2026-05-17T04:59:33.756Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "Usuario.cs",
               "DocumentMoniker": "E:\\Programas\\Curso de Sistema Web Carrito\\CursoMVC\\CapaEntidad\\Usuario.cs",
               "RelativeDocumentMoniker": "CapaEntidad\\Usuario.cs",
               "ToolTip": "E:\\Programas\\Curso de Sistema Web Carrito\\CursoMVC\\CapaEntidad\\Usuario.cs",
               "RelativeToolTip": "CapaEntidad\\Usuario.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-17T01:57:12.911Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "CD_Usuarios.cs",
               "DocumentMoniker": "E:\\Programas\\Curso de Sistema Web Carrito\\CursoMVC\\CapaDatos\\CD_Usuarios.cs",
               "RelativeDocumentMoniker": "CapaDatos\\CD_Usuarios.cs",
               "ToolTip": "E:\\Programas\\Curso de Sistema Web Carrito\\CursoMVC\\CapaDatos\\CD_Usuarios.cs",
               "RelativeToolTip": "CapaDatos\\CD_Usuarios.cs",
-              "ViewState": "AgIAAFcAAAAAAAAAAAAvwHcAAAAxAAAAAAAAAA==",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAvwHIAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-17T01:02:15.868Z",
               "EditorCaption": ""
@@ -95,14 +113,14 @@
               "RelativeDocumentMoniker": "CapaPresentacionAdmin\\Controllers\\HomeController.cs",
               "ToolTip": "E:\\Programas\\Curso de Sistema Web Carrito\\CursoMVC\\CapaPresentacionAdmin\\Controllers\\HomeController.cs",
               "RelativeToolTip": "CapaPresentacionAdmin\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAowDYAAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowCkAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-15T07:20:46.056Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "E:\\Programas\\Curso de Sistema Web Carrito\\CursoMVC\\CapaPresentacionAdmin\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "CapaPresentacionAdmin\\Views\\Shared\\_Layout.cshtml",
